@@ -1,0 +1,2762 @@
+[
+  {
+    "sku": "SKU00001",
+    "title": "Product 1",
+    "attributes": {
+      "color": "green",
+      "size": "XL",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00001.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 201,
+      "warranty_months": 7
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876500Z"
+  },
+  {
+    "sku": "SKU00002",
+    "title": "Product 2",
+    "attributes": {
+      "color": "black",
+      "size": "XS",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00002.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 202,
+      "warranty_months": 8
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876520Z"
+  },
+  {
+    "sku": "SKU00003",
+    "title": "Product 3",
+    "attributes": {
+      "color": "yellow",
+      "size": "XS",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00003.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 203,
+      "warranty_months": 9
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876529Z"
+  },
+  {
+    "sku": "SKU00004",
+    "title": "Product 4",
+    "attributes": {
+      "color": "yellow",
+      "size": "M",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00004.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 204,
+      "warranty_months": 10
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876538Z"
+  },
+  {
+    "sku": "SKU00005",
+    "title": "Product 5",
+    "attributes": {
+      "color": "orange",
+      "size": "M",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00005.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 205,
+      "warranty_months": 11
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876546Z"
+  },
+  {
+    "sku": "SKU00006",
+    "title": "Product 6",
+    "attributes": {
+      "color": "blue",
+      "size": "L",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00006.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 206,
+      "warranty_months": 12
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876556Z"
+  },
+  {
+    "sku": "SKU00007",
+    "title": "Product 7",
+    "attributes": {
+      "color": "gray",
+      "size": "XL",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00007.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 207,
+      "warranty_months": 13
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876565Z"
+  },
+  {
+    "sku": "SKU00008",
+    "title": "Product 8",
+    "attributes": {
+      "color": "gray",
+      "size": "XS",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00008.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 208,
+      "warranty_months": 14
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876577Z"
+  },
+  {
+    "sku": "SKU00009",
+    "title": "Product 9",
+    "attributes": {
+      "color": "yellow",
+      "size": "S",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00009.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 209,
+      "warranty_months": 15
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876586Z"
+  },
+  {
+    "sku": "SKU00010",
+    "title": "Product 10",
+    "attributes": {
+      "color": "orange",
+      "size": "S",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00010.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 210,
+      "warranty_months": 16
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876595Z"
+  },
+  {
+    "sku": "SKU00011",
+    "title": "Product 11",
+    "attributes": {
+      "color": "gray",
+      "size": "XS",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00011.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 211,
+      "warranty_months": 17
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876604Z"
+  },
+  {
+    "sku": "SKU00012",
+    "title": "Product 12",
+    "attributes": {
+      "color": "white",
+      "size": "XS",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00012.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 212,
+      "warranty_months": 18
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876613Z"
+  },
+  {
+    "sku": "SKU00013",
+    "title": "Product 13",
+    "attributes": {
+      "color": "black",
+      "size": "M",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00013.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 213,
+      "warranty_months": 19
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876622Z"
+  },
+  {
+    "sku": "SKU00014",
+    "title": "Product 14",
+    "attributes": {
+      "color": "green",
+      "size": "XS",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00014.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 214,
+      "warranty_months": 20
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876630Z"
+  },
+  {
+    "sku": "SKU00015",
+    "title": "Product 15",
+    "attributes": {
+      "color": "white",
+      "size": "S",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00015.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 215,
+      "warranty_months": 21
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876637Z"
+  },
+  {
+    "sku": "SKU00016",
+    "title": "Product 16",
+    "attributes": {
+      "color": "red",
+      "size": "XS",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00016.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 216,
+      "warranty_months": 22
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876645Z"
+  },
+  {
+    "sku": "SKU00017",
+    "title": "Product 17",
+    "attributes": {
+      "color": "black",
+      "size": "XL",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00017.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 217,
+      "warranty_months": 23
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876652Z"
+  },
+  {
+    "sku": "SKU00018",
+    "title": "Product 18",
+    "attributes": {
+      "color": "black",
+      "size": "L",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00018.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 218,
+      "warranty_months": 6
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876660Z"
+  },
+  {
+    "sku": "SKU00019",
+    "title": "Product 19",
+    "attributes": {
+      "color": "blue",
+      "size": "XL",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00019.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 219,
+      "warranty_months": 7
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876668Z"
+  },
+  {
+    "sku": "SKU00020",
+    "title": "Product 20",
+    "attributes": {
+      "color": "blue",
+      "size": "XL",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00020.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 220,
+      "warranty_months": 8
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876696Z"
+  },
+  {
+    "sku": "SKU00021",
+    "title": "Product 21",
+    "attributes": {
+      "color": "yellow",
+      "size": "L",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00021.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 221,
+      "warranty_months": 9
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876704Z"
+  },
+  {
+    "sku": "SKU00022",
+    "title": "Product 22",
+    "attributes": {
+      "color": "red",
+      "size": "XL",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00022.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 222,
+      "warranty_months": 10
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876712Z"
+  },
+  {
+    "sku": "SKU00023",
+    "title": "Product 23",
+    "attributes": {
+      "color": "green",
+      "size": "S",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00023.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 223,
+      "warranty_months": 11
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876720Z"
+  },
+  {
+    "sku": "SKU00024",
+    "title": "Product 24",
+    "attributes": {
+      "color": "white",
+      "size": "S",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00024.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 224,
+      "warranty_months": 12
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876727Z"
+  },
+  {
+    "sku": "SKU00025",
+    "title": "Product 25",
+    "attributes": {
+      "color": "white",
+      "size": "S",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00025.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 225,
+      "warranty_months": 13
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876735Z"
+  },
+  {
+    "sku": "SKU00026",
+    "title": "Product 26",
+    "attributes": {
+      "color": "black",
+      "size": "M",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00026.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 226,
+      "warranty_months": 14
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876743Z"
+  },
+  {
+    "sku": "SKU00027",
+    "title": "Product 27",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00027.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 227,
+      "warranty_months": 15
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876751Z"
+  },
+  {
+    "sku": "SKU00028",
+    "title": "Product 28",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00028.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 228,
+      "warranty_months": 16
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876758Z"
+  },
+  {
+    "sku": "SKU00029",
+    "title": "Product 29",
+    "attributes": {
+      "color": "green",
+      "size": "L",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00029.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 229,
+      "warranty_months": 17
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876767Z"
+  },
+  {
+    "sku": "SKU00030",
+    "title": "Product 30",
+    "attributes": {
+      "color": "green",
+      "size": "XS",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00030.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 230,
+      "warranty_months": 18
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876775Z"
+  },
+  {
+    "sku": "SKU00031",
+    "title": "Product 31",
+    "attributes": {
+      "color": "gray",
+      "size": "S",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00031.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 231,
+      "warranty_months": 19
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876783Z"
+  },
+  {
+    "sku": "SKU00032",
+    "title": "Product 32",
+    "attributes": {
+      "color": "black",
+      "size": "S",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00032.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 232,
+      "warranty_months": 20
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876791Z"
+  },
+  {
+    "sku": "SKU00033",
+    "title": "Product 33",
+    "attributes": {
+      "color": "gray",
+      "size": "XS",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00033.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 233,
+      "warranty_months": 21
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876799Z"
+  },
+  {
+    "sku": "SKU00034",
+    "title": "Product 34",
+    "attributes": {
+      "color": "orange",
+      "size": "XL",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00034.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 234,
+      "warranty_months": 22
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876807Z"
+  },
+  {
+    "sku": "SKU00035",
+    "title": "Product 35",
+    "attributes": {
+      "color": "white",
+      "size": "XL",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00035.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 235,
+      "warranty_months": 23
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876814Z"
+  },
+  {
+    "sku": "SKU00036",
+    "title": "Product 36",
+    "attributes": {
+      "color": "orange",
+      "size": "XL",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00036.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 236,
+      "warranty_months": 6
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876822Z"
+  },
+  {
+    "sku": "SKU00037",
+    "title": "Product 37",
+    "attributes": {
+      "color": "blue",
+      "size": "XL",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00037.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 237,
+      "warranty_months": 7
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876829Z"
+  },
+  {
+    "sku": "SKU00038",
+    "title": "Product 38",
+    "attributes": {
+      "color": "green",
+      "size": "L",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00038.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 238,
+      "warranty_months": 8
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876837Z"
+  },
+  {
+    "sku": "SKU00039",
+    "title": "Product 39",
+    "attributes": {
+      "color": "gray",
+      "size": "M",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00039.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 239,
+      "warranty_months": 9
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876846Z"
+  },
+  {
+    "sku": "SKU00040",
+    "title": "Product 40",
+    "attributes": {
+      "color": "black",
+      "size": "M",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00040.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 240,
+      "warranty_months": 10
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876854Z"
+  },
+  {
+    "sku": "SKU00041",
+    "title": "Product 41",
+    "attributes": {
+      "color": "red",
+      "size": "M",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00041.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 241,
+      "warranty_months": 11
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876862Z"
+  },
+  {
+    "sku": "SKU00042",
+    "title": "Product 42",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00042.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 242,
+      "warranty_months": 12
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876870Z"
+  },
+  {
+    "sku": "SKU00043",
+    "title": "Product 43",
+    "attributes": {
+      "color": "gray",
+      "size": "XS",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00043.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 243,
+      "warranty_months": 13
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876878Z"
+  },
+  {
+    "sku": "SKU00044",
+    "title": "Product 44",
+    "attributes": {
+      "color": "black",
+      "size": "XS",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00044.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 244,
+      "warranty_months": 14
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876886Z"
+  },
+  {
+    "sku": "SKU00045",
+    "title": "Product 45",
+    "attributes": {
+      "color": "black",
+      "size": "L",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00045.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 245,
+      "warranty_months": 15
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876894Z"
+  },
+  {
+    "sku": "SKU00046",
+    "title": "Product 46",
+    "attributes": {
+      "color": "red",
+      "size": "XL",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00046.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 246,
+      "warranty_months": 16
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876902Z"
+  },
+  {
+    "sku": "SKU00047",
+    "title": "Product 47",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00047.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 247,
+      "warranty_months": 17
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876909Z"
+  },
+  {
+    "sku": "SKU00048",
+    "title": "Product 48",
+    "attributes": {
+      "color": "black",
+      "size": "L",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00048.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 248,
+      "warranty_months": 18
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876916Z"
+  },
+  {
+    "sku": "SKU00049",
+    "title": "Product 49",
+    "attributes": {
+      "color": "white",
+      "size": "XL",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00049.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 249,
+      "warranty_months": 19
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876924Z"
+  },
+  {
+    "sku": "SKU00050",
+    "title": "Product 50",
+    "attributes": {
+      "color": "blue",
+      "size": "M",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00050.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 200,
+      "warranty_months": 20
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876932Z"
+  },
+  {
+    "sku": "SKU00051",
+    "title": "Product 51",
+    "attributes": {
+      "color": "yellow",
+      "size": "L",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00051.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 201,
+      "warranty_months": 21
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876939Z"
+  },
+  {
+    "sku": "SKU00052",
+    "title": "Product 52",
+    "attributes": {
+      "color": "blue",
+      "size": "M",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00052.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 202,
+      "warranty_months": 22
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876947Z"
+  },
+  {
+    "sku": "SKU00053",
+    "title": "Product 53",
+    "attributes": {
+      "color": "green",
+      "size": "M",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00053.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 203,
+      "warranty_months": 23
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876954Z"
+  },
+  {
+    "sku": "SKU00054",
+    "title": "Product 54",
+    "attributes": {
+      "color": "black",
+      "size": "L",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00054.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 204,
+      "warranty_months": 6
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876964Z"
+  },
+  {
+    "sku": "SKU00055",
+    "title": "Product 55",
+    "attributes": {
+      "color": "yellow",
+      "size": "M",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00055.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 205,
+      "warranty_months": 7
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876971Z"
+  },
+  {
+    "sku": "SKU00056",
+    "title": "Product 56",
+    "attributes": {
+      "color": "green",
+      "size": "M",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00056.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 206,
+      "warranty_months": 8
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876979Z"
+  },
+  {
+    "sku": "SKU00057",
+    "title": "Product 57",
+    "attributes": {
+      "color": "blue",
+      "size": "XL",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00057.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 207,
+      "warranty_months": 9
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876987Z"
+  },
+  {
+    "sku": "SKU00058",
+    "title": "Product 58",
+    "attributes": {
+      "color": "black",
+      "size": "XL",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00058.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 208,
+      "warranty_months": 10
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.876995Z"
+  },
+  {
+    "sku": "SKU00059",
+    "title": "Product 59",
+    "attributes": {
+      "color": "orange",
+      "size": "L",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00059.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 209,
+      "warranty_months": 11
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877003Z"
+  },
+  {
+    "sku": "SKU00060",
+    "title": "Product 60",
+    "attributes": {
+      "color": "green",
+      "size": "S",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00060.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 210,
+      "warranty_months": 12
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877011Z"
+  },
+  {
+    "sku": "SKU00061",
+    "title": "Product 61",
+    "attributes": {
+      "color": "green",
+      "size": "M",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00061.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 211,
+      "warranty_months": 13
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877019Z"
+  },
+  {
+    "sku": "SKU00062",
+    "title": "Product 62",
+    "attributes": {
+      "color": "green",
+      "size": "XS",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00062.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 212,
+      "warranty_months": 14
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877028Z"
+  },
+  {
+    "sku": "SKU00063",
+    "title": "Product 63",
+    "attributes": {
+      "color": "blue",
+      "size": "L",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00063.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 213,
+      "warranty_months": 15
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877036Z"
+  },
+  {
+    "sku": "SKU00064",
+    "title": "Product 64",
+    "attributes": {
+      "color": "black",
+      "size": "S",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00064.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 214,
+      "warranty_months": 16
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877043Z"
+  },
+  {
+    "sku": "SKU00065",
+    "title": "Product 65",
+    "attributes": {
+      "color": "orange",
+      "size": "XS",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00065.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 215,
+      "warranty_months": 17
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877052Z"
+  },
+  {
+    "sku": "SKU00066",
+    "title": "Product 66",
+    "attributes": {
+      "color": "blue",
+      "size": "XS",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00066.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 216,
+      "warranty_months": 18
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877059Z"
+  },
+  {
+    "sku": "SKU00067",
+    "title": "Product 67",
+    "attributes": {
+      "color": "red",
+      "size": "S",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00067.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 217,
+      "warranty_months": 19
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877074Z"
+  },
+  {
+    "sku": "SKU00068",
+    "title": "Product 68",
+    "attributes": {
+      "color": "blue",
+      "size": "S",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00068.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 218,
+      "warranty_months": 20
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877082Z"
+  },
+  {
+    "sku": "SKU00069",
+    "title": "Product 69",
+    "attributes": {
+      "color": "gray",
+      "size": "XS",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00069.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 219,
+      "warranty_months": 21
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877090Z"
+  },
+  {
+    "sku": "SKU00070",
+    "title": "Product 70",
+    "attributes": {
+      "color": "red",
+      "size": "XS",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00070.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 220,
+      "warranty_months": 22
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877098Z"
+  },
+  {
+    "sku": "SKU00071",
+    "title": "Product 71",
+    "attributes": {
+      "color": "blue",
+      "size": "XL",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00071.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 221,
+      "warranty_months": 23
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877107Z"
+  },
+  {
+    "sku": "SKU00072",
+    "title": "Product 72",
+    "attributes": {
+      "color": "blue",
+      "size": "S",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00072.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 222,
+      "warranty_months": 6
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877116Z"
+  },
+  {
+    "sku": "SKU00073",
+    "title": "Product 73",
+    "attributes": {
+      "color": "gray",
+      "size": "L",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00073.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 223,
+      "warranty_months": 7
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877123Z"
+  },
+  {
+    "sku": "SKU00074",
+    "title": "Product 74",
+    "attributes": {
+      "color": "green",
+      "size": "M",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00074.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 224,
+      "warranty_months": 8
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877131Z"
+  },
+  {
+    "sku": "SKU00075",
+    "title": "Product 75",
+    "attributes": {
+      "color": "red",
+      "size": "S",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00075.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 225,
+      "warranty_months": 9
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877139Z"
+  },
+  {
+    "sku": "SKU00076",
+    "title": "Product 76",
+    "attributes": {
+      "color": "white",
+      "size": "M",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00076.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 226,
+      "warranty_months": 10
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877147Z"
+  },
+  {
+    "sku": "SKU00077",
+    "title": "Product 77",
+    "attributes": {
+      "color": "gray",
+      "size": "XL",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00077.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 227,
+      "warranty_months": 11
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877154Z"
+  },
+  {
+    "sku": "SKU00078",
+    "title": "Product 78",
+    "attributes": {
+      "color": "white",
+      "size": "XL",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00078.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 228,
+      "warranty_months": 12
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877162Z"
+  },
+  {
+    "sku": "SKU00079",
+    "title": "Product 79",
+    "attributes": {
+      "color": "gray",
+      "size": "XS",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00079.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 229,
+      "warranty_months": 13
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877171Z"
+  },
+  {
+    "sku": "SKU00080",
+    "title": "Product 80",
+    "attributes": {
+      "color": "orange",
+      "size": "L",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00080.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 230,
+      "warranty_months": 14
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877180Z"
+  },
+  {
+    "sku": "SKU00081",
+    "title": "Product 81",
+    "attributes": {
+      "color": "green",
+      "size": "L",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00081.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 231,
+      "warranty_months": 15
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877204Z"
+  },
+  {
+    "sku": "SKU00082",
+    "title": "Product 82",
+    "attributes": {
+      "color": "red",
+      "size": "M",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00082.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 232,
+      "warranty_months": 16
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877215Z"
+  },
+  {
+    "sku": "SKU00083",
+    "title": "Product 83",
+    "attributes": {
+      "color": "green",
+      "size": "S",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00083.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 233,
+      "warranty_months": 17
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877223Z"
+  },
+  {
+    "sku": "SKU00084",
+    "title": "Product 84",
+    "attributes": {
+      "color": "red",
+      "size": "XS",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00084.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 234,
+      "warranty_months": 18
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877232Z"
+  },
+  {
+    "sku": "SKU00085",
+    "title": "Product 85",
+    "attributes": {
+      "color": "orange",
+      "size": "M",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00085.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 235,
+      "warranty_months": 19
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877239Z"
+  },
+  {
+    "sku": "SKU00086",
+    "title": "Product 86",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00086.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 236,
+      "warranty_months": 20
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877248Z"
+  },
+  {
+    "sku": "SKU00087",
+    "title": "Product 87",
+    "attributes": {
+      "color": "orange",
+      "size": "XS",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00087.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 237,
+      "warranty_months": 21
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877256Z"
+  },
+  {
+    "sku": "SKU00088",
+    "title": "Product 88",
+    "attributes": {
+      "color": "gray",
+      "size": "M",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00088.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 238,
+      "warranty_months": 22
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877263Z"
+  },
+  {
+    "sku": "SKU00089",
+    "title": "Product 89",
+    "attributes": {
+      "color": "red",
+      "size": "XL",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00089.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 239,
+      "warranty_months": 23
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877271Z"
+  },
+  {
+    "sku": "SKU00090",
+    "title": "Product 90",
+    "attributes": {
+      "color": "gray",
+      "size": "L",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00090.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 240,
+      "warranty_months": 6
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877366Z"
+  },
+  {
+    "sku": "SKU00091",
+    "title": "Product 91",
+    "attributes": {
+      "color": "gray",
+      "size": "S",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00091.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 241,
+      "warranty_months": 7
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877375Z"
+  },
+  {
+    "sku": "SKU00092",
+    "title": "Product 92",
+    "attributes": {
+      "color": "black",
+      "size": "M",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00092.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 242,
+      "warranty_months": 8
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877382Z"
+  },
+  {
+    "sku": "SKU00093",
+    "title": "Product 93",
+    "attributes": {
+      "color": "blue",
+      "size": "XL",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00093.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 243,
+      "warranty_months": 9
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877391Z"
+  },
+  {
+    "sku": "SKU00094",
+    "title": "Product 94",
+    "attributes": {
+      "color": "white",
+      "size": "XS",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00094.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 244,
+      "warranty_months": 10
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877401Z"
+  },
+  {
+    "sku": "SKU00095",
+    "title": "Product 95",
+    "attributes": {
+      "color": "red",
+      "size": "XL",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00095.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 245,
+      "warranty_months": 11
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877409Z"
+  },
+  {
+    "sku": "SKU00096",
+    "title": "Product 96",
+    "attributes": {
+      "color": "orange",
+      "size": "S",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00096.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 246,
+      "warranty_months": 12
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877416Z"
+  },
+  {
+    "sku": "SKU00097",
+    "title": "Product 97",
+    "attributes": {
+      "color": "green",
+      "size": "S",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00097.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 247,
+      "warranty_months": 13
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877424Z"
+  },
+  {
+    "sku": "SKU00098",
+    "title": "Product 98",
+    "attributes": {
+      "color": "yellow",
+      "size": "XL",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00098.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 248,
+      "warranty_months": 14
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877432Z"
+  },
+  {
+    "sku": "SKU00099",
+    "title": "Product 99",
+    "attributes": {
+      "color": "red",
+      "size": "XL",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00099.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 249,
+      "warranty_months": 15
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877440Z"
+  },
+  {
+    "sku": "SKU00100",
+    "title": "Product 100",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00100.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 200,
+      "warranty_months": 16
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877448Z"
+  },
+  {
+    "sku": "SKU00101",
+    "title": "Product 101",
+    "attributes": {
+      "color": "black",
+      "size": "S",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00101.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 201,
+      "warranty_months": 17
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877455Z"
+  },
+  {
+    "sku": "SKU00102",
+    "title": "Product 102",
+    "attributes": {
+      "color": "yellow",
+      "size": "XS",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00102.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 202,
+      "warranty_months": 18
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877464Z"
+  },
+  {
+    "sku": "SKU00103",
+    "title": "Product 103",
+    "attributes": {
+      "color": "red",
+      "size": "XS",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00103.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 203,
+      "warranty_months": 19
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877473Z"
+  },
+  {
+    "sku": "SKU00104",
+    "title": "Product 104",
+    "attributes": {
+      "color": "green",
+      "size": "XL",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00104.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 204,
+      "warranty_months": 20
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877482Z"
+  },
+  {
+    "sku": "SKU00105",
+    "title": "Product 105",
+    "attributes": {
+      "color": "blue",
+      "size": "XS",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00105.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 205,
+      "warranty_months": 21
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877489Z"
+  },
+  {
+    "sku": "SKU00106",
+    "title": "Product 106",
+    "attributes": {
+      "color": "green",
+      "size": "XS",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00106.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 206,
+      "warranty_months": 22
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877497Z"
+  },
+  {
+    "sku": "SKU00107",
+    "title": "Product 107",
+    "attributes": {
+      "color": "blue",
+      "size": "S",
+      "material": "leather"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00107.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 207,
+      "warranty_months": 23
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877504Z"
+  },
+  {
+    "sku": "SKU00108",
+    "title": "Product 108",
+    "attributes": {
+      "color": "orange",
+      "size": "L",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00108.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 208,
+      "warranty_months": 6
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877512Z"
+  },
+  {
+    "sku": "SKU00109",
+    "title": "Product 109",
+    "attributes": {
+      "color": "red",
+      "size": "L",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00109.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 209,
+      "warranty_months": 7
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877519Z"
+  },
+  {
+    "sku": "SKU00110",
+    "title": "Product 110",
+    "attributes": {
+      "color": "black",
+      "size": "S",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00110.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 210,
+      "warranty_months": 8
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877529Z"
+  },
+  {
+    "sku": "SKU00111",
+    "title": "Product 111",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00111.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 211,
+      "warranty_months": 9
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877536Z"
+  },
+  {
+    "sku": "SKU00112",
+    "title": "Product 112",
+    "attributes": {
+      "color": "red",
+      "size": "XL",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00112.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 212,
+      "warranty_months": 10
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877544Z"
+  },
+  {
+    "sku": "SKU00113",
+    "title": "Product 113",
+    "attributes": {
+      "color": "green",
+      "size": "XS",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00113.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 213,
+      "warranty_months": 11
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877552Z"
+  },
+  {
+    "sku": "SKU00114",
+    "title": "Product 114",
+    "attributes": {
+      "color": "red",
+      "size": "M",
+      "material": "wool"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00114.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 214,
+      "warranty_months": 12
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877560Z"
+  },
+  {
+    "sku": "SKU00115",
+    "title": "Product 115",
+    "attributes": {
+      "color": "white",
+      "size": "XS",
+      "material": "cotton"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00115.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 215,
+      "warranty_months": 13
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877568Z"
+  },
+  {
+    "sku": "SKU00116",
+    "title": "Product 116",
+    "attributes": {
+      "color": "green",
+      "size": "XS",
+      "material": "polyester"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00116.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 216,
+      "warranty_months": 14
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877575Z"
+  },
+  {
+    "sku": "SKU00117",
+    "title": "Product 117",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00117.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 217,
+      "warranty_months": 15
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877582Z"
+  },
+  {
+    "sku": "SKU00118",
+    "title": "Product 118",
+    "attributes": {
+      "color": "red",
+      "size": "XL",
+      "material": "denim"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00118.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 218,
+      "warranty_months": 16
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877591Z"
+  },
+  {
+    "sku": "SKU00119",
+    "title": "Product 119",
+    "attributes": {
+      "color": "black",
+      "size": "M",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00119.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 219,
+      "warranty_months": 17
+    },
+    "tags": [
+      "new"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877599Z"
+  },
+  {
+    "sku": "SKU00120",
+    "title": "Product 120",
+    "attributes": {
+      "color": "gray",
+      "size": "M",
+      "material": "silk"
+    },
+    "media": [
+      {
+        "type": "image",
+        "url": "https://example.com/images/SKU00120.jpg"
+      }
+    ],
+    "specs": {
+      "weight_g": 220,
+      "warranty_months": 18
+    },
+    "tags": [
+      "featured"
+    ],
+    "createdAt": "2025-10-24T18:31:00.877606Z"
+  }
+]

@@ -1,0 +1,1500 @@
+[
+  {
+    "id": 1,
+    "productSku": "SKU00002",
+    "userId": 2,
+    "rating": 2,
+    "title": "Review 1",
+    "body": "Sample review body for SKU00002 (idx 1).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-10-16T18:31:00.885149Z"
+  },
+  {
+    "id": 2,
+    "productSku": "SKU00003",
+    "userId": 3,
+    "rating": 4,
+    "title": "Review 2",
+    "body": "Sample review body for SKU00003 (idx 2).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-08-26T18:31:00.885200Z"
+  },
+  {
+    "id": 3,
+    "productSku": "SKU00004",
+    "userId": 4,
+    "rating": 4,
+    "title": "Review 3",
+    "body": "Sample review body for SKU00004 (idx 3).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-08-29T18:31:00.885211Z"
+  },
+  {
+    "id": 4,
+    "productSku": "SKU00005",
+    "userId": 5,
+    "rating": 5,
+    "title": "Review 4",
+    "body": "Sample review body for SKU00005 (idx 4).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-07-25T18:31:00.885219Z"
+  },
+  {
+    "id": 5,
+    "productSku": "SKU00006",
+    "userId": 6,
+    "rating": 1,
+    "title": "Review 5",
+    "body": "Sample review body for SKU00006 (idx 5).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-07-19T18:31:00.885227Z"
+  },
+  {
+    "id": 6,
+    "productSku": "SKU00007",
+    "userId": 7,
+    "rating": 2,
+    "title": "Review 6",
+    "body": "Sample review body for SKU00007 (idx 6).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-08-07T18:31:00.885236Z"
+  },
+  {
+    "id": 7,
+    "productSku": "SKU00008",
+    "userId": 8,
+    "rating": 4,
+    "title": "Review 7",
+    "body": "Sample review body for SKU00008 (idx 7).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-10-19T18:31:00.885242Z"
+  },
+  {
+    "id": 8,
+    "productSku": "SKU00009",
+    "userId": 9,
+    "rating": 4,
+    "title": "Review 8",
+    "body": "Sample review body for SKU00009 (idx 8).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-09-27T18:31:00.885249Z"
+  },
+  {
+    "id": 9,
+    "productSku": "SKU00010",
+    "userId": 10,
+    "rating": 5,
+    "title": "Review 9",
+    "body": "Sample review body for SKU00010 (idx 9).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-09-20T18:31:00.885259Z"
+  },
+  {
+    "id": 11,
+    "productSku": "SKU00012",
+    "userId": 12,
+    "rating": 2,
+    "title": "Review 11",
+    "body": "Sample review body for SKU00012 (idx 11).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-06T18:31:00.885269Z"
+  },
+  {
+    "id": 12,
+    "productSku": "SKU00013",
+    "userId": 13,
+    "rating": 4,
+    "title": "Review 12",
+    "body": "Sample review body for SKU00013 (idx 12).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-07-28T18:31:00.885274Z"
+  },
+  {
+    "id": 13,
+    "productSku": "SKU00014",
+    "userId": 14,
+    "rating": 4,
+    "title": "Review 13",
+    "body": "Sample review body for SKU00014 (idx 13).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-07-11T18:31:00.885278Z"
+  },
+  {
+    "id": 14,
+    "productSku": "SKU00015",
+    "userId": 15,
+    "rating": 5,
+    "title": "Review 14",
+    "body": "Sample review body for SKU00015 (idx 14).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-10-02T18:31:00.885283Z"
+  },
+  {
+    "id": 15,
+    "productSku": "SKU00016",
+    "userId": 16,
+    "rating": 1,
+    "title": "Review 15",
+    "body": "Sample review body for SKU00016 (idx 15).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-07-08T18:31:00.885287Z"
+  },
+  {
+    "id": 16,
+    "productSku": "SKU00017",
+    "userId": 17,
+    "rating": 2,
+    "title": "Review 16",
+    "body": "Sample review body for SKU00017 (idx 16).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-08-12T18:31:00.885291Z"
+  },
+  {
+    "id": 17,
+    "productSku": "SKU00018",
+    "userId": 18,
+    "rating": 4,
+    "title": "Review 17",
+    "body": "Sample review body for SKU00018 (idx 17).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-10-11T18:31:00.885295Z"
+  },
+  {
+    "id": 18,
+    "productSku": "SKU00019",
+    "userId": 19,
+    "rating": 4,
+    "title": "Review 18",
+    "body": "Sample review body for SKU00019 (idx 18).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-04T18:31:00.885299Z"
+  },
+  {
+    "id": 19,
+    "productSku": "SKU00020",
+    "userId": 20,
+    "rating": 5,
+    "title": "Review 19",
+    "body": "Sample review body for SKU00020 (idx 19).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-10-18T18:31:00.885304Z"
+  },
+  {
+    "id": 20,
+    "productSku": "SKU00021",
+    "userId": 21,
+    "rating": 1,
+    "title": "Review 20",
+    "body": "Sample review body for SKU00021 (idx 20).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-07-29T18:31:00.885308Z"
+  },
+  {
+    "id": 21,
+    "productSku": "SKU00022",
+    "userId": 22,
+    "rating": 2,
+    "title": "Review 21",
+    "body": "Sample review body for SKU00022 (idx 21).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-09-14T18:31:00.885312Z"
+  },
+  {
+    "id": 22,
+    "productSku": "SKU00023",
+    "userId": 23,
+    "rating": 4,
+    "title": "Review 22",
+    "body": "Sample review body for SKU00023 (idx 22).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-06-30T18:31:00.885316Z"
+  },
+  {
+    "id": 23,
+    "productSku": "SKU00024",
+    "userId": 24,
+    "rating": 4,
+    "title": "Review 23",
+    "body": "Sample review body for SKU00024 (idx 23).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-07-29T18:31:00.885320Z"
+  },
+  {
+    "id": 24,
+    "productSku": "SKU00025",
+    "userId": 25,
+    "rating": 5,
+    "title": "Review 24",
+    "body": "Sample review body for SKU00025 (idx 24).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-09-16T18:31:00.885324Z"
+  },
+  {
+    "id": 25,
+    "productSku": "SKU00026",
+    "userId": 26,
+    "rating": 1,
+    "title": "Review 25",
+    "body": "Sample review body for SKU00026 (idx 25).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-07-16T18:31:00.885328Z"
+  },
+  {
+    "id": 26,
+    "productSku": "SKU00027",
+    "userId": 27,
+    "rating": 2,
+    "title": "Review 26",
+    "body": "Sample review body for SKU00027 (idx 26).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-10-23T18:31:00.885332Z"
+  },
+  {
+    "id": 27,
+    "productSku": "SKU00028",
+    "userId": 28,
+    "rating": 4,
+    "title": "Review 27",
+    "body": "Sample review body for SKU00028 (idx 27).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-06-26T18:31:00.885338Z"
+  },
+  {
+    "id": 28,
+    "productSku": "SKU00029",
+    "userId": 29,
+    "rating": 4,
+    "title": "Review 28",
+    "body": "Sample review body for SKU00029 (idx 28).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-09-26T18:31:00.885346Z"
+  },
+  {
+    "id": 29,
+    "productSku": "SKU00030",
+    "userId": 30,
+    "rating": 5,
+    "title": "Review 29",
+    "body": "Sample review body for SKU00030 (idx 29).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-09-19T18:31:00.885353Z"
+  },
+  {
+    "id": 30,
+    "productSku": "SKU00031",
+    "userId": 31,
+    "rating": 1,
+    "title": "Review 30",
+    "body": "Sample review body for SKU00031 (idx 30).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-10-21T18:31:00.885360Z"
+  },
+  {
+    "id": 31,
+    "productSku": "SKU00032",
+    "userId": 32,
+    "rating": 2,
+    "title": "Review 31",
+    "body": "Sample review body for SKU00032 (idx 31).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-07-20T18:31:00.885365Z"
+  },
+  {
+    "id": 32,
+    "productSku": "SKU00033",
+    "userId": 33,
+    "rating": 4,
+    "title": "Review 32",
+    "body": "Sample review body for SKU00033 (idx 32).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-22T18:31:00.885371Z"
+  },
+  {
+    "id": 33,
+    "productSku": "SKU00034",
+    "userId": 34,
+    "rating": 4,
+    "title": "Review 33",
+    "body": "Sample review body for SKU00034 (idx 33).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-10-17T18:31:00.885378Z"
+  },
+  {
+    "id": 34,
+    "productSku": "SKU00035",
+    "userId": 35,
+    "rating": 5,
+    "title": "Review 34",
+    "body": "Sample review body for SKU00035 (idx 34).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-08-02T18:31:00.885385Z"
+  },
+  {
+    "id": 35,
+    "productSku": "SKU00036",
+    "userId": 36,
+    "rating": 1,
+    "title": "Review 35",
+    "body": "Sample review body for SKU00036 (idx 35).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-08-19T18:31:00.885393Z"
+  },
+  {
+    "id": 36,
+    "productSku": "SKU00037",
+    "userId": 37,
+    "rating": 2,
+    "title": "Review 36",
+    "body": "Sample review body for SKU00037 (idx 36).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-09-24T18:31:00.885397Z"
+  },
+  {
+    "id": 37,
+    "productSku": "SKU00038",
+    "userId": 38,
+    "rating": 4,
+    "title": "Review 37",
+    "body": "Sample review body for SKU00038 (idx 37).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-10-18T18:31:00.885401Z"
+  },
+  {
+    "id": 38,
+    "productSku": "SKU00039",
+    "userId": 39,
+    "rating": 4,
+    "title": "Review 38",
+    "body": "Sample review body for SKU00039 (idx 38).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-07-20T18:31:00.885406Z"
+  },
+  {
+    "id": 39,
+    "productSku": "SKU00040",
+    "userId": 40,
+    "rating": 5,
+    "title": "Review 39",
+    "body": "Sample review body for SKU00040 (idx 39).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-07-10T18:31:00.885410Z"
+  },
+  {
+    "id": 40,
+    "productSku": "SKU00041",
+    "userId": 41,
+    "rating": 1,
+    "title": "Review 40",
+    "body": "Sample review body for SKU00041 (idx 40).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-09-15T18:31:00.885417Z"
+  },
+  {
+    "id": 41,
+    "productSku": "SKU00042",
+    "userId": 42,
+    "rating": 2,
+    "title": "Review 41",
+    "body": "Sample review body for SKU00042 (idx 41).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-07-01T18:31:00.885424Z"
+  },
+  {
+    "id": 42,
+    "productSku": "SKU00043",
+    "userId": 43,
+    "rating": 4,
+    "title": "Review 42",
+    "body": "Sample review body for SKU00043 (idx 42).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-09-15T18:31:00.885430Z"
+  },
+  {
+    "id": 43,
+    "productSku": "SKU00044",
+    "userId": 44,
+    "rating": 4,
+    "title": "Review 43",
+    "body": "Sample review body for SKU00044 (idx 43).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-10-09T18:31:00.885437Z"
+  },
+  {
+    "id": 44,
+    "productSku": "SKU00045",
+    "userId": 45,
+    "rating": 5,
+    "title": "Review 44",
+    "body": "Sample review body for SKU00045 (idx 44).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-09-15T18:31:00.885443Z"
+  },
+  {
+    "id": 45,
+    "productSku": "SKU00046",
+    "userId": 46,
+    "rating": 1,
+    "title": "Review 45",
+    "body": "Sample review body for SKU00046 (idx 45).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-08-11T18:31:00.885450Z"
+  },
+  {
+    "id": 46,
+    "productSku": "SKU00047",
+    "userId": 47,
+    "rating": 2,
+    "title": "Review 46",
+    "body": "Sample review body for SKU00047 (idx 46).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-25T18:31:00.885457Z"
+  },
+  {
+    "id": 47,
+    "productSku": "SKU00048",
+    "userId": 48,
+    "rating": 4,
+    "title": "Review 47",
+    "body": "Sample review body for SKU00048 (idx 47).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-07-21T18:31:00.885464Z"
+  },
+  {
+    "id": 48,
+    "productSku": "SKU00049",
+    "userId": 49,
+    "rating": 4,
+    "title": "Review 48",
+    "body": "Sample review body for SKU00049 (idx 48).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-10-09T18:31:00.885470Z"
+  },
+  {
+    "id": 49,
+    "productSku": "SKU00050",
+    "userId": 50,
+    "rating": 5,
+    "title": "Review 49",
+    "body": "Sample review body for SKU00050 (idx 49).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-07-20T18:31:00.885477Z"
+  },
+  {
+    "id": 50,
+    "productSku": "SKU00051",
+    "userId": 51,
+    "rating": 1,
+    "title": "Review 50",
+    "body": "Sample review body for SKU00051 (idx 50).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-08-27T18:31:00.885484Z"
+  },
+  {
+    "id": 51,
+    "productSku": "SKU00052",
+    "userId": 52,
+    "rating": 2,
+    "title": "Review 51",
+    "body": "Sample review body for SKU00052 (idx 51).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-08-13T18:31:00.885491Z"
+  },
+  {
+    "id": 52,
+    "productSku": "SKU00053",
+    "userId": 53,
+    "rating": 4,
+    "title": "Review 52",
+    "body": "Sample review body for SKU00053 (idx 52).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-10-13T18:31:00.885498Z"
+  },
+  {
+    "id": 53,
+    "productSku": "SKU00054",
+    "userId": 54,
+    "rating": 4,
+    "title": "Review 53",
+    "body": "Sample review body for SKU00054 (idx 53).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-08-27T18:31:00.885505Z"
+  },
+  {
+    "id": 54,
+    "productSku": "SKU00055",
+    "userId": 55,
+    "rating": 5,
+    "title": "Review 54",
+    "body": "Sample review body for SKU00055 (idx 54).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-10-04T18:31:00.885512Z"
+  },
+  {
+    "id": 55,
+    "productSku": "SKU00056",
+    "userId": 56,
+    "rating": 1,
+    "title": "Review 55",
+    "body": "Sample review body for SKU00056 (idx 55).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-10-01T18:31:00.885518Z"
+  },
+  {
+    "id": 56,
+    "productSku": "SKU00057",
+    "userId": 57,
+    "rating": 2,
+    "title": "Review 56",
+    "body": "Sample review body for SKU00057 (idx 56).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-09-25T18:31:00.885522Z"
+  },
+  {
+    "id": 57,
+    "productSku": "SKU00058",
+    "userId": 58,
+    "rating": 4,
+    "title": "Review 57",
+    "body": "Sample review body for SKU00058 (idx 57).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-09-18T18:31:00.885526Z"
+  },
+  {
+    "id": 58,
+    "productSku": "SKU00059",
+    "userId": 59,
+    "rating": 4,
+    "title": "Review 58",
+    "body": "Sample review body for SKU00059 (idx 58).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-07-12T18:31:00.885530Z"
+  },
+  {
+    "id": 59,
+    "productSku": "SKU00060",
+    "userId": 60,
+    "rating": 5,
+    "title": "Review 59",
+    "body": "Sample review body for SKU00060 (idx 59).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-09-28T18:31:00.885534Z"
+  },
+  {
+    "id": 60,
+    "productSku": "SKU00061",
+    "userId": 61,
+    "rating": 1,
+    "title": "Review 60",
+    "body": "Sample review body for SKU00061 (idx 60).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-07-25T18:31:00.885538Z"
+  },
+  {
+    "id": 61,
+    "productSku": "SKU00062",
+    "userId": 62,
+    "rating": 2,
+    "title": "Review 61",
+    "body": "Sample review body for SKU00062 (idx 61).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-29T18:31:00.885545Z"
+  },
+  {
+    "id": 62,
+    "productSku": "SKU00063",
+    "userId": 63,
+    "rating": 4,
+    "title": "Review 62",
+    "body": "Sample review body for SKU00063 (idx 62).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-08-01T18:31:00.885552Z"
+  },
+  {
+    "id": 63,
+    "productSku": "SKU00064",
+    "userId": 64,
+    "rating": 4,
+    "title": "Review 63",
+    "body": "Sample review body for SKU00064 (idx 63).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-07-07T18:31:00.885558Z"
+  },
+  {
+    "id": 64,
+    "productSku": "SKU00065",
+    "userId": 65,
+    "rating": 5,
+    "title": "Review 64",
+    "body": "Sample review body for SKU00065 (idx 64).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-10-11T18:31:00.885565Z"
+  },
+  {
+    "id": 65,
+    "productSku": "SKU00066",
+    "userId": 66,
+    "rating": 1,
+    "title": "Review 65",
+    "body": "Sample review body for SKU00066 (idx 65).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-07-21T18:31:00.885571Z"
+  },
+  {
+    "id": 66,
+    "productSku": "SKU00067",
+    "userId": 67,
+    "rating": 2,
+    "title": "Review 66",
+    "body": "Sample review body for SKU00067 (idx 66).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-07-13T18:31:00.885590Z"
+  },
+  {
+    "id": 67,
+    "productSku": "SKU00068",
+    "userId": 68,
+    "rating": 4,
+    "title": "Review 67",
+    "body": "Sample review body for SKU00068 (idx 67).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-10-05T18:31:00.885595Z"
+  },
+  {
+    "id": 68,
+    "productSku": "SKU00069",
+    "userId": 69,
+    "rating": 4,
+    "title": "Review 68",
+    "body": "Sample review body for SKU00069 (idx 68).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-07T18:31:00.885599Z"
+  },
+  {
+    "id": 69,
+    "productSku": "SKU00070",
+    "userId": 70,
+    "rating": 5,
+    "title": "Review 69",
+    "body": "Sample review body for SKU00070 (idx 69).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-08-04T18:31:00.885603Z"
+  },
+  {
+    "id": 70,
+    "productSku": "SKU00071",
+    "userId": 71,
+    "rating": 1,
+    "title": "Review 70",
+    "body": "Sample review body for SKU00071 (idx 70).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-09-26T18:31:00.885607Z"
+  },
+  {
+    "id": 71,
+    "productSku": "SKU00072",
+    "userId": 72,
+    "rating": 2,
+    "title": "Review 71",
+    "body": "Sample review body for SKU00072 (idx 71).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-09-18T18:31:00.885611Z"
+  },
+  {
+    "id": 72,
+    "productSku": "SKU00073",
+    "userId": 73,
+    "rating": 4,
+    "title": "Review 72",
+    "body": "Sample review body for SKU00073 (idx 72).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-07-05T18:31:00.885615Z"
+  },
+  {
+    "id": 73,
+    "productSku": "SKU00074",
+    "userId": 74,
+    "rating": 4,
+    "title": "Review 73",
+    "body": "Sample review body for SKU00074 (idx 73).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-08-21T18:31:00.885619Z"
+  },
+  {
+    "id": 74,
+    "productSku": "SKU00075",
+    "userId": 75,
+    "rating": 5,
+    "title": "Review 74",
+    "body": "Sample review body for SKU00075 (idx 74).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-30T18:31:00.885623Z"
+  },
+  {
+    "id": 75,
+    "productSku": "SKU00076",
+    "userId": 76,
+    "rating": 1,
+    "title": "Review 75",
+    "body": "Sample review body for SKU00076 (idx 75).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-23T18:31:00.885627Z"
+  },
+  {
+    "id": 76,
+    "productSku": "SKU00077",
+    "userId": 77,
+    "rating": 2,
+    "title": "Review 76",
+    "body": "Sample review body for SKU00077 (idx 76).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-07-17T18:31:00.885631Z"
+  },
+  {
+    "id": 77,
+    "productSku": "SKU00078",
+    "userId": 78,
+    "rating": 4,
+    "title": "Review 77",
+    "body": "Sample review body for SKU00078 (idx 77).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-07-12T18:31:00.885635Z"
+  },
+  {
+    "id": 78,
+    "productSku": "SKU00079",
+    "userId": 79,
+    "rating": 4,
+    "title": "Review 78",
+    "body": "Sample review body for SKU00079 (idx 78).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-10-19T18:31:00.885640Z"
+  },
+  {
+    "id": 79,
+    "productSku": "SKU00080",
+    "userId": 80,
+    "rating": 5,
+    "title": "Review 79",
+    "body": "Sample review body for SKU00080 (idx 79).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-08-08T18:31:00.885646Z"
+  },
+  {
+    "id": 80,
+    "productSku": "SKU00081",
+    "userId": 81,
+    "rating": 1,
+    "title": "Review 80",
+    "body": "Sample review body for SKU00081 (idx 80).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-06-27T18:31:00.885653Z"
+  },
+  {
+    "id": 81,
+    "productSku": "SKU00082",
+    "userId": 82,
+    "rating": 2,
+    "title": "Review 81",
+    "body": "Sample review body for SKU00082 (idx 81).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-30T18:31:00.885660Z"
+  },
+  {
+    "id": 82,
+    "productSku": "SKU00083",
+    "userId": 83,
+    "rating": 4,
+    "title": "Review 82",
+    "body": "Sample review body for SKU00083 (idx 82).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-27T18:31:00.885666Z"
+  },
+  {
+    "id": 83,
+    "productSku": "SKU00084",
+    "userId": 84,
+    "rating": 4,
+    "title": "Review 83",
+    "body": "Sample review body for SKU00084 (idx 83).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-07-07T18:31:00.885672Z"
+  },
+  {
+    "id": 84,
+    "productSku": "SKU00085",
+    "userId": 85,
+    "rating": 5,
+    "title": "Review 84",
+    "body": "Sample review body for SKU00085 (idx 84).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-09-25T18:31:00.885679Z"
+  },
+  {
+    "id": 85,
+    "productSku": "SKU00086",
+    "userId": 86,
+    "rating": 1,
+    "title": "Review 85",
+    "body": "Sample review body for SKU00086 (idx 85).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-06-27T18:31:00.885686Z"
+  },
+  {
+    "id": 86,
+    "productSku": "SKU00087",
+    "userId": 87,
+    "rating": 2,
+    "title": "Review 86",
+    "body": "Sample review body for SKU00087 (idx 86).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-10-12T18:31:00.885692Z"
+  },
+  {
+    "id": 87,
+    "productSku": "SKU00088",
+    "userId": 88,
+    "rating": 4,
+    "title": "Review 87",
+    "body": "Sample review body for SKU00088 (idx 87).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-09-29T18:31:00.885696Z"
+  },
+  {
+    "id": 88,
+    "productSku": "SKU00089",
+    "userId": 89,
+    "rating": 4,
+    "title": "Review 88",
+    "body": "Sample review body for SKU00089 (idx 88).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-07-13T18:31:00.885703Z"
+  },
+  {
+    "id": 89,
+    "productSku": "SKU00090",
+    "userId": 90,
+    "rating": 5,
+    "title": "Review 89",
+    "body": "Sample review body for SKU00090 (idx 89).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-29T18:31:00.885708Z"
+  },
+  {
+    "id": 90,
+    "productSku": "SKU00091",
+    "userId": 91,
+    "rating": 1,
+    "title": "Review 90",
+    "body": "Sample review body for SKU00091 (idx 90).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-09-10T18:31:00.885712Z"
+  },
+  {
+    "id": 91,
+    "productSku": "SKU00092",
+    "userId": 92,
+    "rating": 2,
+    "title": "Review 91",
+    "body": "Sample review body for SKU00092 (idx 91).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-07-19T18:31:00.885716Z"
+  },
+  {
+    "id": 92,
+    "productSku": "SKU00093",
+    "userId": 93,
+    "rating": 4,
+    "title": "Review 92",
+    "body": "Sample review body for SKU00093 (idx 92).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-08-27T18:31:00.885720Z"
+  },
+  {
+    "id": 93,
+    "productSku": "SKU00094",
+    "userId": 94,
+    "rating": 4,
+    "title": "Review 93",
+    "body": "Sample review body for SKU00094 (idx 93).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-09-14T18:31:00.885724Z"
+  },
+  {
+    "id": 94,
+    "productSku": "SKU00095",
+    "userId": 95,
+    "rating": 5,
+    "title": "Review 94",
+    "body": "Sample review body for SKU00095 (idx 94).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-09-02T18:31:00.885728Z"
+  },
+  {
+    "id": 95,
+    "productSku": "SKU00096",
+    "userId": 96,
+    "rating": 1,
+    "title": "Review 95",
+    "body": "Sample review body for SKU00096 (idx 95).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-23T18:31:00.885732Z"
+  },
+  {
+    "id": 96,
+    "productSku": "SKU00097",
+    "userId": 97,
+    "rating": 2,
+    "title": "Review 96",
+    "body": "Sample review body for SKU00097 (idx 96).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-30T18:31:00.885736Z"
+  },
+  {
+    "id": 97,
+    "productSku": "SKU00098",
+    "userId": 98,
+    "rating": 4,
+    "title": "Review 97",
+    "body": "Sample review body for SKU00098 (idx 97).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-07-04T18:31:00.885740Z"
+  },
+  {
+    "id": 98,
+    "productSku": "SKU00099",
+    "userId": 99,
+    "rating": 4,
+    "title": "Review 98",
+    "body": "Sample review body for SKU00099 (idx 98).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-08-06T18:31:00.885744Z"
+  },
+  {
+    "id": 99,
+    "productSku": "SKU00100",
+    "userId": 100,
+    "rating": 5,
+    "title": "Review 99",
+    "body": "Sample review body for SKU00100 (idx 99).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-07-26T18:31:00.885748Z"
+  },
+  {
+    "id": 100,
+    "productSku": "SKU00101",
+    "userId": 1,
+    "rating": 1,
+    "title": "Review 100",
+    "body": "Sample review body for SKU00101 (idx 100).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-10-06T18:31:00.885752Z"
+  },
+  {
+    "id": 101,
+    "productSku": "SKU00102",
+    "userId": 2,
+    "rating": 2,
+    "title": "Review 101",
+    "body": "Sample review body for SKU00102 (idx 101).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-07-08T18:31:00.885756Z"
+  },
+  {
+    "id": 102,
+    "productSku": "SKU00103",
+    "userId": 3,
+    "rating": 4,
+    "title": "Review 102",
+    "body": "Sample review body for SKU00103 (idx 102).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-10-06T18:31:00.885760Z"
+  },
+  {
+    "id": 103,
+    "productSku": "SKU00104",
+    "userId": 4,
+    "rating": 4,
+    "title": "Review 103",
+    "body": "Sample review body for SKU00104 (idx 103).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-19T18:31:00.885764Z"
+  },
+  {
+    "id": 104,
+    "productSku": "SKU00105",
+    "userId": 5,
+    "rating": 5,
+    "title": "Review 104",
+    "body": "Sample review body for SKU00105 (idx 104).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-07-14T18:31:00.885768Z"
+  },
+  {
+    "id": 105,
+    "productSku": "SKU00106",
+    "userId": 6,
+    "rating": 1,
+    "title": "Review 105",
+    "body": "Sample review body for SKU00106 (idx 105).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-10-17T18:31:00.885772Z"
+  },
+  {
+    "id": 106,
+    "productSku": "SKU00107",
+    "userId": 7,
+    "rating": 2,
+    "title": "Review 106",
+    "body": "Sample review body for SKU00107 (idx 106).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-10-14T18:31:00.885796Z"
+  },
+  {
+    "id": 107,
+    "productSku": "SKU00108",
+    "userId": 8,
+    "rating": 4,
+    "title": "Review 107",
+    "body": "Sample review body for SKU00108 (idx 107).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-08-30T18:31:00.885801Z"
+  },
+  {
+    "id": 108,
+    "productSku": "SKU00109",
+    "userId": 9,
+    "rating": 4,
+    "title": "Review 108",
+    "body": "Sample review body for SKU00109 (idx 108).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-08-09T18:31:00.885805Z"
+  },
+  {
+    "id": 109,
+    "productSku": "SKU00110",
+    "userId": 10,
+    "rating": 5,
+    "title": "Review 109",
+    "body": "Sample review body for SKU00110 (idx 109).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-10-09T18:31:00.885809Z"
+  },
+  {
+    "id": 110,
+    "productSku": "SKU00111",
+    "userId": 11,
+    "rating": 1,
+    "title": "Review 110",
+    "body": "Sample review body for SKU00111 (idx 110).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-21T18:31:00.885813Z"
+  },
+  {
+    "id": 111,
+    "productSku": "SKU00112",
+    "userId": 12,
+    "rating": 2,
+    "title": "Review 111",
+    "body": "Sample review body for SKU00112 (idx 111).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-10-21T18:31:00.885817Z"
+  },
+  {
+    "id": 112,
+    "productSku": "SKU00113",
+    "userId": 13,
+    "rating": 4,
+    "title": "Review 112",
+    "body": "Sample review body for SKU00113 (idx 112).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-07-14T18:31:00.885821Z"
+  },
+  {
+    "id": 113,
+    "productSku": "SKU00114",
+    "userId": 14,
+    "rating": 4,
+    "title": "Review 113",
+    "body": "Sample review body for SKU00114 (idx 113).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-10-10T18:31:00.885826Z"
+  },
+  {
+    "id": 114,
+    "productSku": "SKU00115",
+    "userId": 15,
+    "rating": 5,
+    "title": "Review 114",
+    "body": "Sample review body for SKU00115 (idx 114).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-08-25T18:31:00.885840Z"
+  },
+  {
+    "id": 115,
+    "productSku": "SKU00116",
+    "userId": 16,
+    "rating": 1,
+    "title": "Review 115",
+    "body": "Sample review body for SKU00116 (idx 115).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-09-14T18:31:00.885846Z"
+  },
+  {
+    "id": 116,
+    "productSku": "SKU00117",
+    "userId": 17,
+    "rating": 2,
+    "title": "Review 116",
+    "body": "Sample review body for SKU00117 (idx 116).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-07-11T18:31:00.885853Z"
+  },
+  {
+    "id": 117,
+    "productSku": "SKU00118",
+    "userId": 18,
+    "rating": 4,
+    "title": "Review 117",
+    "body": "Sample review body for SKU00118 (idx 117).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-07-23T18:31:00.885859Z"
+  },
+  {
+    "id": 118,
+    "productSku": "SKU00119",
+    "userId": 19,
+    "rating": 4,
+    "title": "Review 118",
+    "body": "Sample review body for SKU00119 (idx 118).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-06-27T18:31:00.885866Z"
+  },
+  {
+    "id": 119,
+    "productSku": "SKU00120",
+    "userId": 20,
+    "rating": 5,
+    "title": "Review 119",
+    "body": "Sample review body for SKU00120 (idx 119).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-07-15T18:31:00.885870Z"
+  },
+  {
+    "id": 120,
+    "productSku": "SKU00001",
+    "userId": 21,
+    "rating": 1,
+    "title": "Review 120",
+    "body": "Sample review body for SKU00001 (idx 120).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-07-17T18:31:00.885874Z"
+  },
+  {
+    "id": 121,
+    "productSku": "SKU00002",
+    "userId": 22,
+    "rating": 2,
+    "title": "Review 121",
+    "body": "Sample review body for SKU00002 (idx 121).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-09-17T18:31:00.885879Z"
+  },
+  {
+    "id": 122,
+    "productSku": "SKU00003",
+    "userId": 23,
+    "rating": 4,
+    "title": "Review 122",
+    "body": "Sample review body for SKU00003 (idx 122).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-07-07T18:31:00.885885Z"
+  },
+  {
+    "id": 123,
+    "productSku": "SKU00004",
+    "userId": 24,
+    "rating": 4,
+    "title": "Review 123",
+    "body": "Sample review body for SKU00004 (idx 123).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-24T18:31:00.885892Z"
+  },
+  {
+    "id": 124,
+    "productSku": "SKU00005",
+    "userId": 25,
+    "rating": 5,
+    "title": "Review 124",
+    "body": "Sample review body for SKU00005 (idx 124).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-01T18:31:00.885904Z"
+  },
+  {
+    "id": 125,
+    "productSku": "SKU00006",
+    "userId": 26,
+    "rating": 1,
+    "title": "Review 125",
+    "body": "Sample review body for SKU00006 (idx 125).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-09-22T18:31:00.885910Z"
+  },
+  {
+    "id": 126,
+    "productSku": "SKU00007",
+    "userId": 27,
+    "rating": 2,
+    "title": "Review 126",
+    "body": "Sample review body for SKU00007 (idx 126).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-06-27T18:31:00.885915Z"
+  },
+  {
+    "id": 127,
+    "productSku": "SKU00008",
+    "userId": 28,
+    "rating": 4,
+    "title": "Review 127",
+    "body": "Sample review body for SKU00008 (idx 127).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-08-19T18:31:00.885922Z"
+  },
+  {
+    "id": 128,
+    "productSku": "SKU00009",
+    "userId": 29,
+    "rating": 4,
+    "title": "Review 128",
+    "body": "Sample review body for SKU00009 (idx 128).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-09-15T18:31:00.885929Z"
+  },
+  {
+    "id": 129,
+    "productSku": "SKU00010",
+    "userId": 30,
+    "rating": 5,
+    "title": "Review 129",
+    "body": "Sample review body for SKU00010 (idx 129).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-10-13T18:31:00.885935Z"
+  },
+  {
+    "id": 130,
+    "productSku": "SKU00011",
+    "userId": 31,
+    "rating": 1,
+    "title": "Review 130",
+    "body": "Sample review body for SKU00011 (idx 130).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-23T18:31:00.885943Z"
+  },
+  {
+    "id": 131,
+    "productSku": "SKU00012",
+    "userId": 32,
+    "rating": 2,
+    "title": "Review 131",
+    "body": "Sample review body for SKU00012 (idx 131).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-06T18:31:00.885951Z"
+  },
+  {
+    "id": 132,
+    "productSku": "SKU00013",
+    "userId": 33,
+    "rating": 4,
+    "title": "Review 132",
+    "body": "Sample review body for SKU00013 (idx 132).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-09-22T18:31:00.885958Z"
+  },
+  {
+    "id": 133,
+    "productSku": "SKU00014",
+    "userId": 34,
+    "rating": 4,
+    "title": "Review 133",
+    "body": "Sample review body for SKU00014 (idx 133).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-08-18T18:31:00.885962Z"
+  },
+  {
+    "id": 134,
+    "productSku": "SKU00015",
+    "userId": 35,
+    "rating": 5,
+    "title": "Review 134",
+    "body": "Sample review body for SKU00015 (idx 134).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-08-27T18:31:00.885966Z"
+  },
+  {
+    "id": 135,
+    "productSku": "SKU00016",
+    "userId": 36,
+    "rating": 1,
+    "title": "Review 135",
+    "body": "Sample review body for SKU00016 (idx 135).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-06-26T18:31:00.885971Z"
+  },
+  {
+    "id": 136,
+    "productSku": "SKU00017",
+    "userId": 37,
+    "rating": 2,
+    "title": "Review 136",
+    "body": "Sample review body for SKU00017 (idx 136).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-09-30T18:31:00.885978Z"
+  },
+  {
+    "id": 137,
+    "productSku": "SKU00018",
+    "userId": 38,
+    "rating": 4,
+    "title": "Review 137",
+    "body": "Sample review body for SKU00018 (idx 137).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-22T18:31:00.885985Z"
+  },
+  {
+    "id": 138,
+    "productSku": "SKU00019",
+    "userId": 39,
+    "rating": 4,
+    "title": "Review 138",
+    "body": "Sample review body for SKU00019 (idx 138).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-08-11T18:31:00.885991Z"
+  },
+  {
+    "id": 139,
+    "productSku": "SKU00020",
+    "userId": 40,
+    "rating": 5,
+    "title": "Review 139",
+    "body": "Sample review body for SKU00020 (idx 139).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-06-28T18:31:00.885998Z"
+  },
+  {
+    "id": 140,
+    "productSku": "SKU00021",
+    "userId": 41,
+    "rating": 1,
+    "title": "Review 140",
+    "body": "Sample review body for SKU00021 (idx 140).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-09-22T18:31:00.886005Z"
+  },
+  {
+    "id": 141,
+    "productSku": "SKU00022",
+    "userId": 42,
+    "rating": 2,
+    "title": "Review 141",
+    "body": "Sample review body for SKU00022 (idx 141).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-07-26T18:31:00.886010Z"
+  },
+  {
+    "id": 142,
+    "productSku": "SKU00023",
+    "userId": 43,
+    "rating": 4,
+    "title": "Review 142",
+    "body": "Sample review body for SKU00023 (idx 142).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-10-18T18:31:00.886019Z"
+  },
+  {
+    "id": 143,
+    "productSku": "SKU00024",
+    "userId": 44,
+    "rating": 4,
+    "title": "Review 143",
+    "body": "Sample review body for SKU00024 (idx 143).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-08-09T18:31:00.886023Z"
+  },
+  {
+    "id": 144,
+    "productSku": "SKU00025",
+    "userId": 45,
+    "rating": 5,
+    "title": "Review 144",
+    "body": "Sample review body for SKU00025 (idx 144).",
+    "helpfulVotes": 4,
+    "createdAt": "2025-09-05T18:31:00.886027Z"
+  },
+  {
+    "id": 145,
+    "productSku": "SKU00026",
+    "userId": 46,
+    "rating": 1,
+    "title": "Review 145",
+    "body": "Sample review body for SKU00026 (idx 145).",
+    "helpfulVotes": 5,
+    "createdAt": "2025-09-11T18:31:00.886031Z"
+  },
+  {
+    "id": 146,
+    "productSku": "SKU00027",
+    "userId": 47,
+    "rating": 2,
+    "title": "Review 146",
+    "body": "Sample review body for SKU00027 (idx 146).",
+    "helpfulVotes": 6,
+    "createdAt": "2025-08-13T18:31:00.886036Z"
+  },
+  {
+    "id": 147,
+    "productSku": "SKU00028",
+    "userId": 48,
+    "rating": 4,
+    "title": "Review 147",
+    "body": "Sample review body for SKU00028 (idx 147).",
+    "helpfulVotes": 0,
+    "createdAt": "2025-07-11T18:31:00.886040Z"
+  },
+  {
+    "id": 148,
+    "productSku": "SKU00029",
+    "userId": 49,
+    "rating": 4,
+    "title": "Review 148",
+    "body": "Sample review body for SKU00029 (idx 148).",
+    "helpfulVotes": 1,
+    "createdAt": "2025-07-21T18:31:00.886044Z"
+  },
+  {
+    "id": 149,
+    "productSku": "SKU00030",
+    "userId": 50,
+    "rating": 5,
+    "title": "Review 149",
+    "body": "Sample review body for SKU00030 (idx 149).",
+    "helpfulVotes": 2,
+    "createdAt": "2025-09-04T18:31:00.886048Z"
+  },
+  {
+    "id": 150,
+    "productSku": "SKU00031",
+    "userId": 51,
+    "rating": 1,
+    "title": "Review 150",
+    "body": "Sample review body for SKU00031 (idx 150).",
+    "helpfulVotes": 3,
+    "createdAt": "2025-08-28T18:31:00.886052Z"
+  },
+  {
+    "productSku": "SKU00001",
+    "userId": 10,
+    "rating": 5,
+    "title": "Great!",
+    "body": "Loved it",
+    "helpfulVotes": 0
+  }
+]

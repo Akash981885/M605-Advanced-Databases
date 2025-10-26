@@ -1,0 +1,65 @@
+### NoSQL JSON commands ###
+
+✅ FIND (search)
+✅ INSERT
+✅ UPDATE
+✅ DELETE
+✅ AGGREGATION (AVG Rating)
+
+
+=========================================================================
+
+cd C:\Users\Acer\Desktop\NoSQL>
+
+=========================================================================
+
+✅ 1. FIND (Search Documents)
+
+python nosql_json.py find catalog_products.json --filter "{ \"attributes.color\": \"black\", \"attributes.size\": \"M\" }" --limit 5
+
+===========================================================================
+✅ Find reviews with rating = 5
+
+python nosql_json.py find reviews.json --filter "{ \"rating\": 5 }"
+
+===========================================================================
+✅ Find logs of type = CHECKOUT
+
+python nosql_json.py find event_logs.json --filter "{ \"type\": \"CHECKOUT\" }" --limit 5
+
+===========================================================================
+
+✅ 2. INSERT (Add One New Document)
+
+✅ Insert a new review
+
+python nosql_json.py insert reviews.json --doc "{ \"productSku\": \"SKU00001\", \"userId\": 10, \"rating\": 5, \"title\": \"Great!\", \"body\": \"Loved it\", \"helpfulVotes\": 0 }"
+
+===========================================================================
+
+✅ 3. UPDATE (Modify a Document)
+✅ Update review where id = 10
+
+python nosql_json.py update reviews.json --where "{ \"id\": 10 }" --set "{ \"rating\": 4, \"helpfulVotes\": 5 }"
+
+
+✅ Update multiple docs (add --multi)
+python nosql_json.py update reviews.json --where "{ \"rating\": 3 }" --set "{ \"rating\": 4 }" --multi
+
+=================================================================================
+
+
+✅ 4. DELETE (Remove Document)
+✅ Delete review where id = 10
+
+python nosql_json.py delete reviews.json --where "{ \"id\": 10 }"
+
+=================================================================================
+
+✅ 5. AGGREGATION (Top 10 Avg Ratings)
+✅ Find top products by average rating
+
+python nosql_json.py avg-rating reviews.json
+
+=================================================================================
+
